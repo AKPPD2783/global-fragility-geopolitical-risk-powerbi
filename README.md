@@ -23,3 +23,21 @@
 ## Key Analytical Findings
 
 <img width="1135" height="673" alt="key-analytical-findings" src="https://github.com/user-attachments/assets/90c3307d-831a-4b7e-9f08-e2069cf483d1" />
+
+## Technical Data Model
+
+<img width="1914" height="942" alt="technical-data-model-visual" src="https://github.com/user-attachments/assets/96f1aedb-9fc0-44ce-8ff7-71e08774c528" />
+
+The project demonstrates:
+- Dimensional data modeling and fact tables at different grains.
+- Power Query transformations and indicator unpivoting.
+- Advanced DAX, including CALCULATE, TREATAS, SELECTEDVALUE, and REMOVEFILTERS.
+- Geographic data enrichment using ISO country codes and coordinates.
+- Independent country benchmarking.
+- Python-based statistical analysis and data validation.
+- Reproducible report development suitable for version control.
+
+### Important
+The Fund for Peace identifies its FSI material as licensed under CC BY-NC-SA 4.0.
+
+
