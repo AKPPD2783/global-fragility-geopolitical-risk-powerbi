@@ -19,3 +19,7 @@
 -	Security & Cohesion	Security apparatus, factionalized elites and group grievances
 -	Indicator Correlation & Associations	66 unique Pearson correlations
 -	Country Intelligence Profile	Country-specific scorecards and global benchmarks
+
+## Key Analytical Findings
+
+<img width="1135" height="673" alt="key-analytical-findings" src="https://github.com/user-attachments/assets/90c3307d-831a-4b7e-9f08-e2069cf483d1" />
